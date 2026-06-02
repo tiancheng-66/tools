@@ -8,6 +8,7 @@
 | --- | --- | --- |
 | [clean-old-pics](./clean-old-pics) | 按创建时间清理目录下的旧图片，支持 dry-run 预览 | Python 3.6.8+ |
 | [git-update-zip](./git-update-zip/) | git 根据某一次commit生成更新包 ｜ Shell |
+| [ssh-log-clean](./ssh-log-clean/) | SSH 登录与认证日志查看、删除命令记录 | Shell |
 
 ## 约定
 
